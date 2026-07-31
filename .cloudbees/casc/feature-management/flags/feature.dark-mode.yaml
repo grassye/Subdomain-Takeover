@@ -1,0 +1,14 @@
+---
+apiVersion: featuremanagement.cloudbees.io/v1alpha1
+kind: flag
+
+flag: feature.dark-mode
+flagType: boolean
+description: Enable dark mode UI
+labels:
+  - ui
+  - frontend
+
+availableValues:
+
+isPermanent: false

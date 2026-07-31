@@ -1,9 +1,0 @@
-flag: feature.dark-mode
-type: flags
-description: Enable dark mode UI ahaha
-labels:
-  - ui
-  - frontend
-variations:
-  - light
-  - da

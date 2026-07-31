@@ -1,4 +1,0 @@
-property: isBetaUser
-type: properties
-description: User enrolled in beta program
-propertyType: Boolean

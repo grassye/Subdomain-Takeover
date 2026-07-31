@@ -1,8 +1,0 @@
-targetGroup: beta-testers
-type: target-groups
-description: Users enrolled in beta program
-condition:
-  property:
-    propertyConditions:
-      - operator: is-true
-        property: isBetaUser
