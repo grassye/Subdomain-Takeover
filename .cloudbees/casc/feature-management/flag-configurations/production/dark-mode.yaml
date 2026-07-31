@@ -1,0 +1,11 @@
+flag: feature.dark-mode
+type: flags
+conditions:
+  - property:
+      propertyConditions:
+        - operator: equals
+          property: userTier
+          operands:
+            - premium
+    value: dark
+value: light
