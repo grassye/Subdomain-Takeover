@@ -1,0 +1,4 @@
+property: userTier
+type: properties
+description: User subscription level
+propertyType: String
