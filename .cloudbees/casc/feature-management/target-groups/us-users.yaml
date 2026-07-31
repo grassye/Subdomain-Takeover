@@ -1,0 +1,10 @@
+targetGroup: us-users
+type: target-groups
+description: Users in United States
+condition:
+  property:
+    propertyConditions:
+      - operator: equals
+        property: country
+        operands:
+          - US
