@@ -1,0 +1,11 @@
+targetGroup: premium-users
+type: target-groups
+description: Users with premium subscription
+condition:
+  property:
+    propertyConditions:
+      - operator: equals-one-of
+        property: userTier
+        operands:
+          - premium
+          - enterprise
